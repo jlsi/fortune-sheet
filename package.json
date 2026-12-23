@@ -76,7 +76,8 @@
   "resolutions": {
     "react": "^18.2.0",
     "eslint": "^8.31.0",
-    "**/execa/cross-spawn": "7.1.2"
+    "**/execa/cross-spawn": "7.1.2",
+    "handlebars": "4.7.10"
   },
   "peerDependencies": {
     "react": ">= 18.2.0"
